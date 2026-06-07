@@ -1,4 +1,4 @@
-# Experimento 7.3: Alocação de Linha de Montagem (Assembly Line Scheduling)
+# Alocação de Linha de Montagem (Assembly Line Scheduling)
 
 Este repositório contém o código-fonte, os scripts de benchmarking e a análise experimental desenvolvidos para o **Experimento 7.3: Linha de Montagem**, seguindo as diretrizes e regras especificadas pelo professor (Tópicos 1 a 5).
 
